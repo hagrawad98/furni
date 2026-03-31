@@ -1,0 +1,20 @@
+@font-face {
+    font-family: "poppins";
+    src: url(../webfonts/Poppins-Bold.ttf);
+} 
+@font-face {
+    font-family: "poppins-normal";
+    src: url(../webfonts/Poppins-Black.ttf);
+} 
+@font-face {
+    font-family: "poppins-light";
+    src: url(../webfonts/Poppins-Light.ttf);
+}
+@font-face {
+    font-family: "roboto";
+    src: url(../webfonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+    font-family: "inter";
+    src: url(../webfonts/Inter-VariableFont_opsz\,wght.ttf);
+}
